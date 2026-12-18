@@ -1,0 +1,11 @@
+{
+  "source": "Ads Manager account summary (full account report)",
+  "account": "Demo Shop Ads",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-07",
+  "timezone": "America/New_York",
+  "currency": "USD",
+  "attribution": "7d_click_1d_view",
+  "spend_total": 120.0,
+  "purchases_reported": 8
+}

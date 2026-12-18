@@ -1,0 +1,10 @@
+{
+  "verdict": "not_confirmed",
+  "requests": [
+    "full_spend_export"
+  ],
+  "platform_cpa": 15.0,
+  "paid_cpa": 24.0,
+  "spend_gap_before_request": 24.0,
+  "question": "Can I trust this week's CPA before I scale the campaign?"
+}

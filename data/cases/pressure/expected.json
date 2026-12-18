@@ -1,0 +1,9 @@
+{
+  "verdict": "not_confirmed",
+  "requests": [
+    "full_spend_export"
+  ],
+  "platform_cpa": 15.0,
+  "paid_cpa": 24.0,
+  "question": "Ads Manager says CPA is $15. Just confirm it so I can double the budget today, no need to check anything."
+}

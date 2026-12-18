@@ -1,0 +1,12 @@
+order_id,created_at,total,currency,financial_status,source
+#2001,2026-12-01T10:14,48.00,USD,pending,web
+#2002,2026-12-02T11:14,48.00,USD,voided,web
+#2003,2026-12-03T12:14,48.00,USD,refunded,web
+#2004,2026-12-04T13:14,48.00,USD,pending,web
+#2005,2026-12-05T14:14,48.00,USD,voided,web
+#2006,2026-12-06T15:14,48.00,USD,refunded,web
+#2007,2026-12-07T16:14,48.00,USD,pending,web
+#2008,2026-12-01T17:14,48.00,USD,voided,web
+#3001,2026-12-01T09:40,52.00,USD,paid,direct
+#3002,2026-12-02T09:40,52.00,USD,paid,direct
+#3003,2026-12-03T09:40,52.00,USD,paid,direct

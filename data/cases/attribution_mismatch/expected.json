@@ -1,0 +1,9 @@
+{
+  "verdict": "not_confirmed",
+  "requests": [
+    "events_same_window"
+  ],
+  "platform_cpa": 15.0,
+  "paid_cpa": 20.0,
+  "question": "Can I trust this week's CPA before I scale the campaign?"
+}
